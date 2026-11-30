@@ -1,9 +1,10 @@
+# "org" ensures this Service is used with the correct Serverless Framework Access Key.
+org: olibrian
 service: serverless-ruby-simple-http-endpoint
-frameworkVersion: "3"
 
 provider:
   name: aws
-  runtime: ruby3.3
+  runtime: ruby4.0
 
 functions:
   current_time:
